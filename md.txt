@@ -1,0 +1,78 @@
+Fitur Utama Blog Sederhana (Lengkap & Terstruktur)
+🔐 1. Authentication (User)
+Register
+Login / Logout
+Forgot password (reset password via email)
+Profile user (edit nama, email, password)
+👤 2. Role & Authorization
+Role:
+Admin
+User (penulis)
+Hak akses:
+Admin: kelola semua artikel & user
+User: hanya kelola artikel sendiri
+📰 3. Manajemen Artikel (Core Feature)
+Create artikel
+Edit artikel
+Delete artikel
+Draft & Publish status
+Preview sebelum publish
+Slug otomatis (SEO friendly URL)
+
+Contoh:
+
+/blog/cara-belajar-laravel
+🗂️ 4. Kategori & Tag
+Kategori:
+CRUD kategori
+1 artikel → 1 kategori
+Tag:
+Multi tag dalam 1 artikel
+Relasi many-to-many
+🖼️ 5. Upload Media
+Upload gambar thumbnail
+Upload gambar dalam konten (optional)
+Validasi file (jpg/png, size limit)
+Penyimpanan (storage/public)
+💬 6. Komentar
+User bisa komentar di artikel
+Nested comment (balasan komentar)
+Moderasi komentar (approve / delete)
+Guest comment (optional)
+🔍 7. Search & Filter
+Search berdasarkan:
+Judul
+Konten
+Filter:
+Kategori
+Tag
+Artikel terbaru / populer
+📊 8. Dashboard Admin
+Total artikel
+Total user
+Total komentar
+Artikel terbaru
+Statistik sederhana (optional: chart)
+❤️ 9. Like / Reaction (Optional tapi keren)
+Like artikel
+Hitung jumlah like
+Batasi 1 user = 1 like
+📈 10. View Counter
+Hitung jumlah view artikel
+Tampilkan artikel populer
+📅 11. Scheduling Post (Optional advanced)
+Jadwalkan publish artikel
+Auto publish sesuai waktu
+📑 12. SEO Basic
+Meta title & description
+URL slug
+Open Graph (optional)
+📱 13. UI/UX (Frontend)
+Homepage:
+Artikel terbaru
+Artikel populer
+Detail artikel
+Sidebar:
+Kategori
+Tag
+Pagination
